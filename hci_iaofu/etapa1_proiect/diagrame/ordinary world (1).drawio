@@ -1,0 +1,121 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Page-1" id="M1kKcCBtRXjkr_yLOF07">
+    <mxGraphModel dx="2325" dy="1453" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-1" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Ordinary World&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-155" y="270" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-13" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Give me an Object&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="160" y="320" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-14" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;From what material is that object made of ?&amp;nbsp;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="160" y="440" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-15" value="Image of the Object" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="470" y="380" width="250" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-16" value="Name of the Object" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="530" y="320" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-18" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Phase 1. Prompt engiiner the llm to&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Create a Central Object that will be inspiration for the characters and the rest of the world&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="125" y="190" width="310" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-20" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Phase 2. Prompt engineer the llm to&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Create the World&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="800" y="160" width="310" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-21" value="Image of the World" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1190" y="350" width="250" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-22" value="&lt;div&gt;&lt;div&gt;Show posibilites of places ( the design space of the geographical place ) :&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Mountains&lt;/div&gt;&lt;div&gt;Lakes&lt;/div&gt;&lt;div&gt;Bridges&lt;/div&gt;&lt;div&gt;Forests&lt;/div&gt;&lt;div&gt;Plains&lt;/div&gt;&lt;div&gt;Volcanos&lt;/div&gt;&lt;div&gt;Villages&lt;/div&gt;&lt;div&gt;Cities&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="795" y="280" width="320" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-23" value="&lt;div&gt;&lt;div&gt;After choosing a location, how does it look. What is made of&lt;/div&gt;&lt;/div&gt;&lt;div&gt;The Design Space of Elements; A snowy mountain. A jungle like mountain. A mountain with something weird. &lt;b&gt;And it should be inspired by the object&lt;/b&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="795" y="520" width="320" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-24" value="A.I. Description of The World ( on the left there is a mountain with etc etc, on the right there is a plain with etc etc, in the centre there is village with etc etc )" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1190" y="510" width="250" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-25" value="&lt;div&gt;&lt;div&gt;Place the Location on the map ( Where is this place located )&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="805" y="660" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-27" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Phase 3. Prompt engineer the llm to&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;describe the village ( Let s zoom in into the village )&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1480" y="160" width="310" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-28" value="&lt;div&gt;&lt;div&gt;Show posibilites of places in a city ( the design space of a city ) ( CONSIDERING AGAIN THE VILLAGE TYPE IT WAS DESCRIBED PREVIOUSLY AND THE OBJECT. SO THE DESIGN SPACE MAY VARRY DEPENDING ON THE VILLAGE TYPE -- maybe it s a village built in trees, maybe a village made out of clocks, maybe it s sci fy village etc )&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;workshops&lt;/div&gt;&lt;div&gt;schools&lt;/div&gt;&lt;div&gt;churches&lt;/div&gt;&lt;div&gt;townhalls&amp;nbsp;&lt;/div&gt;&lt;div&gt;roads&lt;/div&gt;&lt;div&gt;etc etc&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1475" y="310" width="320" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-29" value="&lt;div&gt;&lt;div&gt;what is the purpose of this place. What do people do here ? How are their every day lives there ?&lt;/div&gt;&lt;/div&gt;&lt;div&gt;A.I. Should prompt some ideeas here. User should have an option ( he can write, or he can prompt some ideeas and let a.i. generate and see what gives )&lt;/div&gt;&lt;div&gt;Here also someones must place the OBJECT in one of the places.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1491" y="550" width="290" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-30" value="Image of the City" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1840" y="350" width="250" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-31" value="A.I. Description of The City, telling the purpose of each place in the city and where the object is&amp;nbsp;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1841" y="520" width="250" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-32" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Phase 4. Prompt engineer the llm to&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;describe a chosen place in the village where there are a lot of people ( Let s zoom in into the specific place )&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2125" y="170" width="310" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-33" value="&lt;div&gt;Let&#39;s describe now the place we entered. The design space of such place ( depending on where we choose the design space should vary. We could be in a school, we could be in a pub, we could be in a square etc )&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;paintings&lt;/div&gt;&lt;div&gt;tables&lt;/div&gt;&lt;div&gt;objects specific to that place&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2115" y="310" width="320" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-34" value="&lt;div&gt;&lt;div&gt;Give meaning to each object. What is the object used for. What is its meaning etc.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2135" y="550" width="290" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-35" value="Image of the place" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2460" y="340" width="250" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-36" value="A.I. Description of The Place" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2460" y="520" width="250" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-37" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Phase 5. Prompt engineer the llm to&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;create characters in this specific place&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2750" y="180" width="310" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-38" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Phase 6. Co-Create interactions between the characters&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3395" y="145" width="310" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-39" value="&lt;div&gt;Now in this part you should try to create some interactions between the characters. Describe what would you like to happen. What does each character do. What are their everyday task.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3390" y="275" width="320" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-40" value="After that who approaches who. What is actually happening. you should have the option to throw some ideas and then A.I. Would generate some dialogue. Then you can change it dinamically.&amp;nbsp;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3395" y="425" width="320" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-41" value="Then something should happen with the OBJECT." style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3395" y="565" width="320" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-42" value="People should now be in panic. Write some ideas of would happen next. What would people do now. AND NOW WE SHOULD FIND OUT WHO IS THE HERO !&lt;div&gt;AND THIS IS THE CALL FOR ADVENTURE&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3395" y="705" width="320" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-43" value="Image of the characters in the place" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3090" y="320" width="250" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-44" value="A.I. Description of characters" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3090" y="500" width="250" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-45" value="&lt;div&gt;Describe the characters inside the place. The design space of social status of them:&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;-- it s marketer&lt;/div&gt;&lt;div&gt;-- it s a bartender&lt;/div&gt;&lt;div&gt;-- it s teacher&lt;/div&gt;&lt;div&gt;-- it s a guard&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2740" y="315" width="320" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-46" value="&lt;div&gt;What does this charcater do every day. What is their task&lt;/div&gt;&lt;div&gt;How does he do it. What his status. Is he good is he bad at it. Does he like it does he not ?&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;What s an emotion of him. How is he everyday ? Sad Angry Happy ?&lt;/div&gt;&lt;div&gt;How does he walk How does stand. USE VAPAPO&lt;/div&gt;&lt;div&gt;How is his character like. Use FIVE BIG PERSONALITIES&lt;/div&gt;&lt;div&gt;or HAVE THE OPTION TO WRITE YOUR IDEEA DIRECTLY&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2740" y="460" width="320" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="36W_kiXZ0TC-pxwmkGYM-47" value="LLM should generate the whole description now of the character" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2775" y="670" width="250" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="B8EHBIP0YKRH9oYmDEDt-1" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Call to Adventure&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-160" y="380" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="B8EHBIP0YKRH9oYmDEDt-3" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Refuse the Call&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-160" y="490" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="B8EHBIP0YKRH9oYmDEDt-4" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Phase 7 Refusal of the call&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="3780" y="145" width="310" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="B8EHBIP0YKRH9oYmDEDt-5" value="Here it depends on the Phase 6 part. It s pretty dynamic. The hero may have refused the call in the CALL FOR ADVENTURE. Is at the choice of the user and how he co created the story. If the refusal did not happen yet we could have a different scene with the BFF who would try to convince the hero to go on an adventure.&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;If another scene is created again we should make a new room. ( we could train an a.i. to help us co create to design a space for a scene and to put characters into place. )&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="3780" y="275" width="320" height="195" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

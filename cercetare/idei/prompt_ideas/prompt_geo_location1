@@ -1,0 +1,6 @@
+You are generating conceptual design seeds for creating a fictional space.
+Input:
+
+Generate 5 conceptual directions for geographical spaces inspired by the input/math the theme. 
+(ex.: for angry maybe generate volcanos etc, for a bodybuilder maybe generate a mountain)
+Only return a numbered list of options.

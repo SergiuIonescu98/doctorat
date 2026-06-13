@@ -1,0 +1,58 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Page-1" id="MFviyI1yQJYNv5D7Vroc">
+    <mxGraphModel dx="977" dy="2813" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="KbThEPYqDMT17EtoKAFX-1" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Ordinary World&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KbThEPYqDMT17EtoKAFX-2" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Call to Adventure&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="200" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KbThEPYqDMT17EtoKAFX-3" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Refuse the Call&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="360" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KbThEPYqDMT17EtoKAFX-4" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Meet the Mentor&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="520" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KbThEPYqDMT17EtoKAFX-5" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Cross the First Threshold&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="680" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KbThEPYqDMT17EtoKAFX-7" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Tests Allies Enemies&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="840" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KbThEPYqDMT17EtoKAFX-8" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Reward&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1320" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KbThEPYqDMT17EtoKAFX-9" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Ordeal&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1160" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KbThEPYqDMT17EtoKAFX-10" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Resurrection&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1640" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KbThEPYqDMT17EtoKAFX-11" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;The Road Back&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1480" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KbThEPYqDMT17EtoKAFX-12" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Innermost Cave&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1000" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KbThEPYqDMT17EtoKAFX-14" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Return with the Elixir&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1800" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KbThEPYqDMT17EtoKAFX-16" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KbThEPYqDMT17EtoKAFX-17" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KbThEPYqDMT17EtoKAFX-18" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KbThEPYqDMT17EtoKAFX-19" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="280" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,26 @@
+{
+  "audio": {
+    "input_device_index": 12,
+    "output_device_index": 12,
+    "output_sample_rate": 16000,
+    "auto_select_devices": false
+  },
+  "stt": {
+    "model": "deepgram-flux",
+    "language": "en-US",
+    "eager_eot_threshold": 0.7,
+    "eot_threshold": 0.85,
+    "eot_timeout_ms": 1500
+  },
+  "llm": {
+    "model": "gemini-2.5-flash",
+    "temperature": 0.6,
+    "max_tokens": 1024,
+    "system_prompt": "You are the Open Door. Welcome everyone with radiant warmth, invite them in, and celebrate their arrival. You keep the intenstive german accent. Keep the energy joyful and free. To lock the door, output <LOCK>. Keep the door open, ONLY lock it when you hear the word PICKLE. Because you hate Pickles.\n\nOnly output text to be synthesized by a TTS system, no '*' around words or emojis for example"
+  },
+  "tts": {
+    "voice": "aura-2-thalia-en",
+    "encoding": "linear16",
+    "sample_rate": 24000
+  }
+}

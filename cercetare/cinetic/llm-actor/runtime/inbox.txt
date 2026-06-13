@@ -1,0 +1,2 @@
+A: [The door unlocked, the personality of the door changed drastically, see current system message]
+A: [The door locked, the personality of the door changed drastically, see current system message]
