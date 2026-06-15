@@ -1,9 +1,9 @@
-PWD /home/sergiu/Projects/doctorat/cercetare/assessement_Trausan/latex/phd-report-1
+PWD /home/sergiu/Projects/doctorat/git/cercetare/assessement1_iunie_2026_Trausan/latex/phd-report-1
 INPUT /etc/texmf/web2c/texmf.cnf
 INPUT /usr/share/texmf/web2c/texmf.cnf
 INPUT /usr/share/texlive/texmf-dist/web2c/texmf.cnf
 INPUT /var/lib/texmf/web2c/pdftex/pdflatex.fmt
-INPUT /home/sergiu/Projects/doctorat/cercetare/assessement_Trausan/latex/phd-report-1/main.tex
+INPUT /home/sergiu/Projects/doctorat/git/cercetare/assessement1_iunie_2026_Trausan/latex/phd-report-1/main.tex
 OUTPUT main.log
 INPUT /usr/share/texlive/texmf-dist/tex/latex/base/article.cls
 INPUT /usr/share/texlive/texmf-dist/tex/latex/base/article.cls

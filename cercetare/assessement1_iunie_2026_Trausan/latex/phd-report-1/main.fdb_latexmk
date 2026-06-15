@@ -1,14 +1,14 @@
 # Fdb version 3
-["bibtex main"] 1781258720 "main.aux" "main.bbl" "main" 1781258722
+["bibtex main"] 1781495127 "main.aux" "main.bbl" "main" 1781495128
   "/usr/share/texlive/texmf-dist/bibtex/bst/natbib/plainnat.bst" 1233624470 26816 ffe5423d2019860bad9f54bc402fac15 ""
-  "main.aux" 1781258721 2695 efdc29b03d8cc6b1df1310d3f60cd33e "pdflatex"
+  "main.aux" 1781495128 2695 0bbd0da04a4c7ddeda35d9a88b05e9a4 "pdflatex"
   "references.bib" 1780757598 492 2782e1564d0f86dc893cb349e803402a ""
   (generated)
   "main.bbl"
   "main.blg"
-["pdflatex"] 1781258721 "/home/sergiu/Projects/doctorat/cercetare/assessement_Trausan/latex/phd-report-1/main.tex" "main.pdf" "main" 1781258722
+["pdflatex"] 1781495127 "/home/sergiu/Projects/doctorat/git/cercetare/assessement1_iunie_2026_Trausan/latex/phd-report-1/main.tex" "main.pdf" "main" 1781495128
   "/etc/texmf/web2c/texmf.cnf" 1675876238 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/sergiu/Projects/doctorat/cercetare/assessement_Trausan/latex/phd-report-1/main.tex" 1781258718 35828 c45ed4c181cf6ed4c6825b0445c9ede4 ""
+  "/home/sergiu/Projects/doctorat/git/cercetare/assessement1_iunie_2026_Trausan/latex/phd-report-1/main.tex" 1781495126 38449 38b744889c4363adc6149e4f3571c4fe ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/tcrm1200.tfm" 1136768653 1536 74b7293ec3713bb7fdca8dd1bd1f469c ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm" 1136768653 1324 c910af8c371558dc20f2d7822f66fe64 ""
@@ -80,11 +80,11 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1644012257 39432 7155514e09a3d69036fac785183a21c2 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1780739977 4379155 98693266ff65f58d9f98aff394de12d2 ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1780739998 2800115 cbd8a56e112339f39c00ee48cd51e990 ""
-  "main.aux" 1781258721 2695 efdc29b03d8cc6b1df1310d3f60cd33e "pdflatex"
-  "main.bbl" 1781258721 417 fe6014ca084810a2642323cbec76281e "bibtex main"
-  "main.out" 1781258721 2322 57c74cd69db45001c0caafb4dad2ea6e "pdflatex"
-  "main.tex" 1781258718 35828 c45ed4c181cf6ed4c6825b0445c9ede4 ""
-  "main.toc" 1781258721 1215 707b826f21b93c5b6e9afe50625ce4af "pdflatex"
+  "main.aux" 1781495128 2695 0bbd0da04a4c7ddeda35d9a88b05e9a4 "pdflatex"
+  "main.bbl" 1781495127 417 fe6014ca084810a2642323cbec76281e "bibtex main"
+  "main.out" 1781495128 2322 57c74cd69db45001c0caafb4dad2ea6e "pdflatex"
+  "main.tex" 1781495126 38449 38b744889c4363adc6149e4f3571c4fe ""
+  "main.toc" 1781495128 1215 123257c375f733a28121cbc472bf3d9e "pdflatex"
   (generated)
   "main.aux"
   "main.log"
